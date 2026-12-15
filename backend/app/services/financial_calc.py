@@ -1,5 +1,4 @@
-import math
-from datetime import date, datetime
+from datetime import date
 from typing import Dict, List, Optional
 import httpx
 import numpy as np

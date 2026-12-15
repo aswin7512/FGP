@@ -1,5 +1,5 @@
 import os
-from datetime import date, datetime
+from datetime import date
 from typing import Optional
 from dotenv import load_dotenv
 from fastapi import FastAPI, HTTPException
